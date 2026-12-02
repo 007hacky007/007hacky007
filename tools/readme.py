@@ -33,8 +33,9 @@ def _tile(profile: Profile, p: Project) -> str:
 
 def render_readme(profile: Profile) -> str:
     out = [GENERATED, f"# {profile.heading}", *profile.intro]
-    nav = [f'<a href="#{c.id}">{escape(c.nav)}</a>' for c in profile.categories]
-    nav.append('<a href="#contributions">Contributions</a>')
+    # GitHub turns id="x" into id="user-content-x" and does not resolve "#x" on profile pages.
+    nav = [f'<a href="#user-content-{c.id}">{escape(c.nav)}</a>' for c in profile.categories]
+    nav.append('<a href="#user-content-contributions">Contributions</a>')
     out.append("<p>" + " · ".join(nav) + "</p>")
 
     for c in profile.categories:

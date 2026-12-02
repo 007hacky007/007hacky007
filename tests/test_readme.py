@@ -36,10 +36,12 @@ class ReadmeTest(unittest.TestCase):
         self.assertEqual(heads, [c.heading for c in PROFILE.categories] + ["🤝 I also help other projects"])
 
     def test_nav_anchors(self):
+        # GitHub renders <a id="x"> as id="user-content-x" and, on profile pages,
+        # does not map "#x" to it, so nav links must use the prefixed id.
         hrefs = re.findall(r'href="#([^"]+)"', README)
-        self.assertEqual(hrefs, ["apps", "home", "ai", "games", "contributions"])
+        self.assertEqual(hrefs, [f"user-content-{i}" for i in ["apps", "home", "ai", "games", "contributions"]])
         for h in hrefs:
-            self.assertEqual(README.count(f'<a id="{h}"></a>'), 1, h)
+            self.assertEqual(README.count(f'<a id="{h.removeprefix("user-content-")}"></a>'), 1, h)
 
     def test_spotlight_banner_links_repo(self):
         for c in PROFILE.categories:

@@ -6,7 +6,7 @@ I've been running Linux servers professionally for over 15 years, mostly Debian,
 
 Here I publish what I build for myself: small desktop apps, add-ons for my home server and tools that let AI coding agents do real work. Old games ported to modern machines are at the bottom.
 
-<p><a href="#apps">Desktop apps</a> · <a href="#home">Home server</a> · <a href="#ai">AI agent tools</a> · <a href="#games">Old games</a> · <a href="#contributions">Contributions</a></p>
+<p><a href="#user-content-apps">Desktop apps</a> · <a href="#user-content-home">Home server</a> · <a href="#user-content-ai">AI agent tools</a> · <a href="#user-content-games">Old games</a> · <a href="#user-content-contributions">Contributions</a></p>
 
 <a id="apps"></a>
 
