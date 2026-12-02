@@ -1,0 +1,294 @@
+# Everything on the profile page comes from this file.
+# Edit it, then run: python3 tools/build.py
+
+[profile]
+user = "007hacky007"
+heading = "Hi there 👋"
+intro = [
+  "I've been running Linux servers professionally for over 15 years, mostly Debian, and writing the tooling around them. Security is the part I care about most.",
+  "Here I publish what I build for myself: small desktop apps, add-ons for my home server and tools that let AI coding agents do real work. Old games ported to modern machines are at the bottom.",
+]
+
+[[category]]
+id = "apps"
+nav = "Desktop apps"
+heading = "🖥️ Small apps that fix one thing"
+lead = "Desktop apps I wrote because nothing else did the job."
+
+[[category]]
+id = "home"
+nav = "Home server"
+heading = "🏠 Running Jellyfin, Frigate or Home Assistant?"
+lead = "Add-ons and integrations I run on my own home server."
+
+[[category]]
+id = "ai"
+nav = "AI agent tools"
+heading = "🤖 Tools for AI coding agents"
+lead = "MCP servers that give an agent real access, with clear limits on what it can touch."
+
+[[category]]
+id = "games"
+nav = "Old games"
+heading = "🎮 Old games on new machines"
+lead = "Old games running natively on Apple Silicon Macs and modern Windows, often with upscaled or redrawn art. Most need your own copy of the game."
+
+# ---------- Desktop apps ----------
+
+[[project]]
+id = "recoverkit"
+repo = "RecoverKit"
+name = "RecoverKit"
+category = "apps"
+blurb = "Password recovery for your own Office, PDF, ZIP/RAR, VeraCrypt, iPhone backup and Wi-Fi files."
+icon = "assets/icons/recoverkit.svg"
+[project.banner]
+style = "window"
+kicker = "Desktop app · Windows · GPU or CPU"
+title = "RecoverKit"
+text = "Locked out of your own PDF, Office file, ZIP, VeraCrypt volume or iPhone backup? Get the password back."
+colors = ["#1d4ed8", "#0b1b4a"]
+accent = "#a9c4ff"
+images = ["assets/shots/recoverkit-log.png", "assets/shots/recoverkit-wizard.png"]
+
+[[project]]
+id = "photounwatermark"
+repo = "PhotoUnwatermark"
+name = "PhotoUnwatermark"
+category = "apps"
+blurb = "Remove the same visible watermark from a whole set of photos. macOS and Windows."
+icon = "assets/icons/photounwatermark.svg"
+
+[[project]]
+id = "sleep-on-low-battery"
+repo = "macos-sleep-on-low-battery"
+name = "Sleep on Low Battery"
+category = "apps"
+blurb = "Puts your Mac to sleep at a set battery level, even when something keeps it awake."
+icon = "assets/icons/sleep-on-low-battery.png"
+
+[[project]]
+id = "monaco-dcaron"
+repo = "monaco-font-dcaron-fix"
+name = "Monaco ď fix"
+category = "apps"
+blurb = "Fixes the wrong ď in the Monaco font."
+icon = "assets/icons/monaco-dcaron.svg"
+
+# ---------- Home server ----------
+
+[[project]]
+id = "frigate-abr"
+repo = "frigate-abr"
+name = "frigate-abr"
+category = "home"
+blurb = "Adaptive bitrate for Frigate: a quality selector on every player, GPU transcoding only while someone watches."
+icon = "assets/icons/frigate-abr.svg"
+[project.banner]
+style = "bleed"
+kicker = "Frigate NVR add-on"
+title = "frigate-abr"
+text = "Watch your cameras smoothly on a slow connection. A quality selector on every player; lower tiers are transcoded on the GPU only while someone watches."
+accent = "#7dd3fc"
+images = ["assets/shots/frigate-abr-menu.png"]
+position = "right 20%"
+size = "auto 135%"
+
+[[project]]
+id = "csfd-rating"
+repo = "jellyfin-csfd-rating"
+name = "ČSFD rating"
+category = "home"
+blurb = "Jellyfin plugin that shows ČSFD ratings on posters and detail pages."
+icon = "assets/icons/csfd-rating.png"
+
+[[project]]
+id = "car-maintenance"
+repo = "car_maintenance"
+name = "Car maintenance"
+category = "home"
+blurb = "Home Assistant integration that tracks service, inspection and vignette by date and mileage."
+icon = "assets/icons/car-maintenance.png"
+
+[[project]]
+id = "faikin-power"
+repo = "faikin_power"
+name = "Faikin power"
+category = "home"
+blurb = "Estimated power use for Faikin air conditioners, native in Home Assistant."
+icon = "assets/icons/faikin-power.svg"
+
+[[project]]
+id = "library-renamer"
+repo = "jellyfin-content-renamer-cli"
+name = "Library renamer"
+category = "home"
+blurb = "Cleans up movie names in your library using ČSFD."
+icon = "assets/icons/library-renamer.svg"
+
+# ---------- AI agent tools ----------
+
+[[project]]
+id = "winbench"
+repo = "winbench"
+name = "winbench"
+category = "ai"
+blurb = "Lets an AI coding agent drive a Windows test VM: GUI automation, crash dumps, debugging, snapshots."
+icon = "assets/icons/winbench.svg"
+[project.banner]
+style = "terminal"
+kicker = "MCP server · Windows 11 VM on Proxmox"
+title = "winbench"
+text = "Let Claude Code test your Windows program in a real Windows VM: click through the GUI, catch crashes, debug, roll back to clean."
+colors = ["#0f4c81", "#0a1626"]
+accent = "#93c5fd"
+lines = [
+  "› screen_describe(interactive_only=true)",
+  "Interactive elements of \"*notes - Notepad\"",
+  "(modal dialog \"Notepad\" is open)",
+  "e1 | Button \"Save\" | (287,351) | focused",
+  "e2 | Button \"Don't save\" | (378,351)",
+  "› ui_click(\"e1\")",
+  "› crashes()",
+  "› vm_rollback(\"clean\")",
+]
+
+[[project]]
+id = "mail-mcp"
+repo = "mail-mcp"
+name = "mail-mcp"
+category = "ai"
+blurb = "Apple Mail MCP server: reads mail and writes drafts, and cannot send or delete anything."
+icon = "assets/icons/mail-mcp.svg"
+
+# ---------- Old games ----------
+
+[[project]]
+id = "street-rod"
+repo = "street-rod-remastered"
+name = "Street Rod"
+category = "games"
+blurb = "The 1989 hot-rod game, native on Windows and Apple Silicon Macs, with a smooth high-resolution road."
+icon = "assets/icons/street-rod.png"
+[project.banner]
+style = "before_after"
+kicker = "Game port · macOS · Windows"
+title = "Street Rod, remastered"
+text = "The 1989 hot-rod game rebuilt to run natively, with a smooth high-resolution road and every picture redrawn."
+accent = "#ffb454"
+images = ["assets/shots/street-rod-ova.png"]
+labels = ["Original", "Remastered"]
+
+[[project]]
+id = "nfs-underground-2"
+repo = "NFSU2-macOS-native"
+name = "NFS Underground 2"
+category = "games"
+blurb = "Native on Apple Silicon Macs: 119 fps where Wine gets 10-15."
+icon = "assets/icons/nfs-underground-2.png"
+
+[[project]]
+id = "mad-tv"
+repo = "mad-tv-upscaled"
+name = "Mad TV"
+category = "games"
+blurb = "The 1991 TV station manager on macOS and Windows, every picture upscaled 6x."
+icon = "assets/icons/mad-tv.png"
+
+[[project]]
+id = "horke-leto"
+repo = "horke-leto-remastered"
+name = "Horké léto"
+category = "games"
+blurb = "The 1998 Czech adventure on macOS and Windows, upscaled and redrawn."
+icon = "assets/icons/horke-leto.png"
+
+[[project]]
+id = "kdo-chce-bit-milionare"
+repo = "kdo-chce-bit-milionare"
+name = "Kdo chce bít milionáře"
+category = "games"
+blurb = "Native port of the 2000 Czech game for Windows and macOS, with optional upscaled art."
+icon = "assets/icons/kdo-chce-bit-milionare.png"
+
+[[project]]
+id = "gearhead-garage"
+repo = "gearhead-garage-macos-arm64"
+name = "Gearhead Garage"
+category = "games"
+blurb = "Gearhead Garage running natively on Apple Silicon Macs."
+icon = "assets/icons/gearhead-garage.png"
+
+[[project]]
+id = "black-and-white-2"
+repo = "black-and-white-2"
+name = "Black & White 2"
+category = "games"
+blurb = "Native Apple Silicon port by static recompilation."
+icon = "assets/icons/black-and-white-2.png"
+
+[[project]]
+id = "thats-you"
+repo = "thats-you-desktop"
+name = "That's You!"
+category = "games"
+blurb = "The PS4 party game on Mac and PC, with phones as controllers."
+icon = "assets/icons/thats-you.png"
+
+[[project]]
+id = "nfs-4"
+repo = "need-for-speed-4-macos-arm64"
+name = "NFS 4"
+category = "games"
+blurb = "Need for Speed IV: High Stakes, native on Apple Silicon Macs."
+icon = "assets/icons/nfs-4.png"
+
+[[project]]
+id = "nfs-porsche"
+repo = "nfs-porsche-macos-arm64"
+name = "NFS Porsche"
+category = "games"
+blurb = "Need for Speed: Porsche Unleashed, native on Apple Silicon Macs with Metal graphics."
+icon = "assets/icons/nfs-porsche.png"
+
+[[project]]
+id = "nfs-most-wanted"
+repo = "nfs-most-wanted-macos-arm64"
+name = "NFS Most Wanted"
+category = "games"
+blurb = "Need for Speed Most Wanted (2005), native on Apple Silicon Macs with Metal graphics."
+icon = "assets/icons/nfs-most-wanted.png"
+
+# ---------- Contributions ----------
+
+[[contribution]]
+name = "penguin-mail"
+repo = "c9dev/penguin-mail"
+
+[[contribution]]
+name = "WireTunnels"
+repo = "FMDigitech/WireTunnels"
+
+[[contribution]]
+name = "agent-deck"
+repo = "asheshgoplani/agent-deck"
+
+[[contribution]]
+name = "AirConnect"
+repo = "philippe44/AirConnect"
+
+[[contribution]]
+name = "SpotConnect"
+repo = "philippe44/SpotConnect"
+
+[[contribution]]
+name = "cspot"
+repo = "philippe44/cspot"
+
+[[contribution]]
+name = "Frigate"
+repo = "blakeblackshear/frigate"
+
+[[contribution]]
+name = "Jellyfin TVHeadend"
+repo = "jellyfin/jellyfin-plugin-tvheadend"
