@@ -1,8 +1,11 @@
+import dataclasses
 import unittest
 from pathlib import Path
 
-from tools.build import BUDGET, jobs, over_budget
+from tools import render
+from tools.build import BUDGET, jobs, over_budget, tile_overflows
 from tools.model import load_profile
+from tools.pages import TILE_SIZE, tile_html
 
 ROOT = Path(__file__).resolve().parent.parent
 PROFILE = load_profile(ROOT / "projects.toml")
@@ -25,6 +28,25 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(over_budget([("a.webp", "banner", 300 * 1024)]), [])
         self.assertEqual(over_budget([("a.webp", "banner", 300 * 1024 + 1)]), ["a.webp"])
         self.assertEqual(over_budget([("t.png", "tile", 31 * 1024)]), ["t.png"])
+
+
+
+@unittest.skipUnless(Path(render.CHROME).exists(), "Chrome not installed")
+class CaptionFitTest(unittest.TestCase):
+    def tile(self, name):
+        p = dataclasses.replace(PROFILE.others("apps")[0], name=name)
+        return render.screenshot(tile_html(p, "dark", ROOT), *TILE_SIZE)
+
+    def test_normal_names_fit(self):
+        for name in ["PhotoUnwatermark", "Kdo chce bít milionáře", "NFS Underground 2"]:
+            with self.subTest(name=name):
+                self.assertFalse(tile_overflows(self.tile(name)))
+
+    def test_long_single_word_is_caught(self):
+        self.assertTrue(tile_overflows(self.tile("PhotoUnwatermarkStudioXY")))
+
+    def test_three_lines_is_caught(self):
+        self.assertTrue(tile_overflows(self.tile("WWW MMMMMMM WWWWW MMMMMM")))
 
 
 if __name__ == "__main__":

@@ -91,7 +91,7 @@ title = "frigate-abr"
 text = "Watch your cameras smoothly on a slow connection. A quality selector on every player; lower tiers are transcoded on the GPU only while someone watches."
 accent = "#7dd3fc"
 images = ["assets/shots/frigate-abr-menu.png"]
-position = "right 20%"
+position = "right top"
 size = "auto 135%"
 
 [[project]]

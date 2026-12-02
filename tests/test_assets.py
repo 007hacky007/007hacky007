@@ -32,6 +32,15 @@ class AssetsTest(unittest.TestCase):
                 self.assertFalse(META_KEYS & set(info), f"{f}: {sorted(info)}")
                 self.assertFalse(getattr(Image.open(f), "text", {}), f"{f}: text chunks")
 
+    def test_frigate_shot_has_no_black_frame(self):
+        with Image.open(ROOT / "assets/shots/frigate-abr-menu.png") as im:
+            g = im.convert("L")
+        w, h = g.size
+        top = g.crop((0, 0, w, 4)).getextrema()[1]
+        right = g.crop((w - 4, 0, w, h)).getextrema()[1]
+        self.assertGreater(top, 40, "top edge is a black border")
+        self.assertGreater(right, 40, "right edge is a black border")
+
     def test_no_unicode_dashes_in_repo_text(self):
         tracked = subprocess.run(
             ["git", "ls-files", "--cached", "--others", "--exclude-standard"],

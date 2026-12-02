@@ -20,6 +20,20 @@ from tools.pages import BANNER_SIZE, TILE_SIZE, banner_html, tile_html  # noqa: 
 from tools.readme import banner_path, render_readme, tile_path  # noqa: E402
 
 BUDGET = {"banner": 300 * 1024, "tile": 30 * 1024}
+# At 2x the icon ends at y=148 and two caption lines end by y=227 (see templates/style.css).
+CAPTION_TOP, CAPTION_LIMIT = 150, 228
+
+
+def tile_overflows(img) -> bool:
+    """True if a tile caption touches the side edges or runs onto a third line."""
+    alpha = img.getchannel("A")
+    w, h = alpha.size
+    caption = alpha.crop((0, CAPTION_TOP, w, h))
+    box = caption.getbbox()
+    if box is None:
+        return False
+    left, _, right, bottom = box
+    return left <= 1 or right >= w - 1 or CAPTION_TOP + bottom > CAPTION_LIMIT
 
 
 @dataclass(frozen=True)
@@ -48,6 +62,8 @@ def over_budget(sizes: list[tuple[str, str, int]]) -> list[str]:
 
 def _run(job: Job, root: Path) -> tuple[str, str, int]:
     img = render.screenshot(job.html, job.width, job.height)
+    if job.kind == "tile" and tile_overflows(img):
+        raise ValueError(f"{job.out}: project name does not fit in two lines, shorten it in projects.toml")
     dest = root / job.out
     (render.save_banner if job.kind == "banner" else render.save_tile)(img, dest)
     return job.out, job.kind, dest.stat().st_size
@@ -66,8 +82,12 @@ def main(root: Path = ROOT) -> int:
     for stale in images.iterdir():
         if stale not in keep:
             stale.unlink()
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        sizes = list(pool.map(lambda j: _run(j, root), todo))
+    try:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            sizes = list(pool.map(lambda j: _run(j, root), todo))
+    except ValueError as e:
+        print(e, file=sys.stderr)
+        return 1
     (root / "README.md").write_text(render_readme(profile), encoding="utf-8")
     for path, kind, size in sizes:
         print(f"{size / 1024:7.1f} KB  {path}")
