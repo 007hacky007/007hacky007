@@ -54,6 +54,15 @@ class RenderTest(unittest.TestCase):
         with Image.open(t) as im:
             self.assertEqual(im.convert("RGBA").getpixel((0, 0))[3], 0)
 
+    def test_tile_keeps_gradients(self):
+        grad = Image.new("RGBA", (240, 256))
+        grad.putdata([(x, (x * 3 + y) % 256, y, 255) for y in range(256) for x in range(240)])
+        t = self.tmp / "g.png"
+        render.save_tile(grad, t)
+        with Image.open(t) as im:
+            got = im.convert("RGBA")
+        self.assertEqual(list(got.getdata()), list(grad.getdata()))
+
     def test_deterministic(self):
         outs = []
         for i in range(2):

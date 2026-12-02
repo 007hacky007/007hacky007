@@ -50,5 +50,5 @@ def save_banner(img: Image.Image, out: Path) -> None:
 
 def save_tile(img: Image.Image, out: Path) -> None:
     out.parent.mkdir(parents=True, exist_ok=True)
-    q = _pixels(img).quantize(colors=256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE)
-    q.save(out, "PNG", optimize=True)
+    # Lossless: palette reduction bands the gradients in app icons.
+    _pixels(img).save(out, "PNG", optimize=True)
