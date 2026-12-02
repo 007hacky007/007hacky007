@@ -27,9 +27,10 @@ class BannerTest(unittest.TestCase):
                     self.assertIn(html.escape(s), out)
 
     def test_banner_min_font_sizes(self):
-        self.assertGreaterEqual(css_px(".banner .d"), 15)
-        self.assertGreaterEqual(css_px(".banner .h"), 28)
-        self.assertGreaterEqual(css_px(".banner .k"), 12)
+        # Chosen so the description stays readable when a phone scales the banner to ~0.38x.
+        self.assertGreaterEqual(css_px(".banner .d"), 21)
+        self.assertGreaterEqual(css_px(".banner .h"), 36)
+        self.assertGreaterEqual(css_px(".banner .k"), 15)
 
     def test_banner_style_class(self):
         for p in SPOTS.values():

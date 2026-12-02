@@ -12,7 +12,7 @@ Here I publish what I build for myself: small desktop apps, add-ons for my home 
 
 ## 🖥️ Small apps that fix one thing
 
-Desktop apps I wrote because nothing else did the job.
+Built because I needed them, someone around me did, the topic interested me or there was no open source alternative.
 
 <p align="center"><a href="https://github.com/007hacky007/RecoverKit"><img src="images/banner-recoverkit.webp" width="100%" alt="RecoverKit: Password recovery for your own Office, PDF, ZIP/RAR, VeraCrypt, iPhone backup and Wi-Fi files."></a></p>
 
