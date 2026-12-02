@@ -1,0 +1,57 @@
+[profile]
+user = "007hacky007"
+heading = "Hi"
+intro = ["One.", "Two."]
+
+[[category]]
+id = "a"
+heading = "Cat A"
+lead = "Lead A."
+nav = "A"
+
+[[category]]
+id = "b"
+heading = "Cat B"
+lead = "Lead B."
+nav = "B"
+
+[[project]]
+id = "recoverkit"
+repo = "RecoverKit"
+name = "RecoverKit"
+category = "a"
+blurb = "Blurb."
+icon = "a.png"
+[project.banner]
+style = "window"
+kicker = "K"
+title = "T"
+text = "X"
+colors = ["#000000", "#111111"]
+images = ["shot.png"]
+
+[[project]]
+id = "second"
+repo = "Second"
+name = "Second"
+category = "a"
+blurb = "Blurb."
+icon = "b.png"
+
+[[project]]
+id = "third"
+repo = "Third"
+name = "Third"
+category = "b"
+blurb = "Blurb."
+icon = "c.png"
+[project.banner]
+style = "terminal"
+kicker = "K"
+title = "T"
+text = "X"
+lines = ["› run"]
+
+[[contribution]]
+name = "penguin-mail"
+repo = "c9dev/penguin-mail"
