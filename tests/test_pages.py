@@ -87,7 +87,7 @@ class TileTest(unittest.TestCase):
 class NoExternalTest(unittest.TestCase):
     def test_no_external_urls(self):
         outs = [banner_html(p, ROOT) for p in SPOTS.values()]
-        outs += [tile_html(p, t, ROOT) for p in PROFILE.projects if not p.banner for t in ("dark", "light")]
+        outs += [tile_html(p, t, ROOT) for p in PROFILE.projects for t in ("dark", "light")]
         for out in outs:
             self.assertNotIn("http://", out)
             self.assertNotIn("https://", out)

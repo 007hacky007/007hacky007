@@ -47,9 +47,8 @@ def render_readme(profile: Profile) -> str:
             f'<p align="center"><a href="{profile.repo_url(spot)}"><img src="{banner_path(spot)}" '
             f'width="100%" alt="{_attr(spot.name + ": " + spot.blurb)}"></a></p>',
         ]
-        rest = profile.others(c.id)
-        if rest:
-            out.append('<p align="center">\n' + "\n".join(_tile(profile, p) for p in rest) + "\n</p>")
+        row = [spot, *profile.others(c.id)]  # the spotlight's own tile leads the row under its banner
+        out.append('<p align="center">\n' + "\n".join(_tile(profile, p) for p in row) + "\n</p>")
 
     links = " · ".join(f"[{c.name}]({profile.pulls_url(c)})" for c in profile.contributions)
     out += ['<a id="contributions"></a>', f"## {CONTRIB_HEADING}", links]

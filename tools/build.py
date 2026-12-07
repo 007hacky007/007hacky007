@@ -50,9 +50,9 @@ def jobs(profile: Profile, root: Path) -> list[Job]:
     for p in profile.projects:
         if p.banner:
             out.append(Job("banner", banner_path(p), banner_html(p, root), *BANNER_SIZE))
-        else:
-            for theme in ("dark", "light"):
-                out.append(Job("tile", tile_path(p, theme), tile_html(p, theme, root), *TILE_SIZE))
+        # every project gets a tile, the spotlight too, so its icon also sits in the row under the banner
+        for theme in ("dark", "light"):
+            out.append(Job("tile", tile_path(p, theme), tile_html(p, theme, root), *TILE_SIZE))
     return out
 
 

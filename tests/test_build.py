@@ -17,7 +17,9 @@ class BuildTest(unittest.TestCase):
         paths = [j.out for j in js]
         self.assertEqual(len(paths), len(set(paths)))
         self.assertEqual(sum(1 for j in js if j.kind == "banner"), 4)
-        self.assertEqual(sum(1 for j in js if j.kind == "tile"), 36)
+        # every project has a tile, also the one shown in its category's banner
+        self.assertEqual(sum(1 for j in js if j.kind == "tile"), 2 * len(PROFILE.projects))
+        self.assertIn("images/tile-street-rod-dark.png", paths)
         self.assertIn("images/banner-street-rod.webp", paths)
         self.assertIn("images/tile-mail-mcp-light.png", paths)
         self.assertEqual({(j.width, j.height) for j in js if j.kind == "banner"}, {(900, 260)})

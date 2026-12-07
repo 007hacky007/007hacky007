@@ -62,7 +62,7 @@ class ReadmeTest(unittest.TestCase):
                     rf'<img src="{re.escape(tile_path(p, "light"))}" width="120" alt="[^"]+" title="[^"]+"></picture></a>'
                 )
                 self.assertEqual(len(re.findall(pat, README)), 1)
-        self.assertEqual(README.count("<picture>"), sum(1 for p in PROFILE.projects if not p.banner))
+        self.assertEqual(README.count("<picture>"), len(PROFILE.projects))
 
     def test_alt_is_escaped(self):
         self.assertIn('alt="Black &amp; White 2"', README)
@@ -88,3 +88,14 @@ class ReadmeTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SpotlightTileTest(unittest.TestCase):
+    def test_every_project_has_a_tile_and_the_spotlight_comes_first(self):
+        for c in PROFILE.categories:
+            spot = PROFILE.spotlight(c.id)
+            with self.subTest(c=c.id):
+                section = README.split(f'<a id="{c.id}"></a>', 1)[1].split('<a id="', 1)[0]
+                tiles = re.findall(r'srcset="images/tile-([a-z0-9-]+)-dark.png"', section)
+                self.assertEqual(tiles[0], spot.id)
+                self.assertEqual(tiles, [spot.id] + [p.id for p in PROFILE.others(c.id)])

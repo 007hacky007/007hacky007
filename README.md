@@ -17,6 +17,7 @@ Built because I needed them, someone around me did, the topic interested me or t
 <p align="center"><a href="https://github.com/007hacky007/RecoverKit"><img src="images/banner-recoverkit.webp" width="100%" alt="RecoverKit: Password recovery for your own Office, PDF, ZIP/RAR, VeraCrypt, iPhone backup and Wi-Fi files."></a></p>
 
 <p align="center">
+<a href="https://github.com/007hacky007/RecoverKit"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-recoverkit-dark.png"><img src="images/tile-recoverkit-light.png" width="120" alt="RecoverKit" title="Password recovery for your own Office, PDF, ZIP/RAR, VeraCrypt, iPhone backup and Wi-Fi files."></picture></a>
 <a href="https://github.com/007hacky007/PhotoUnwatermark"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-photounwatermark-dark.png"><img src="images/tile-photounwatermark-light.png" width="120" alt="PhotoUnwatermark" title="Remove the same visible watermark from a whole set of photos. macOS and Windows."></picture></a>
 <a href="https://github.com/007hacky007/macos-sleep-on-low-battery"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-sleep-on-low-battery-dark.png"><img src="images/tile-sleep-on-low-battery-light.png" width="120" alt="Sleep on Low Battery" title="Puts your Mac to sleep at a set battery level, even when something keeps it awake."></picture></a>
 <a href="https://github.com/007hacky007/monaco-font-dcaron-fix"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-monaco-dcaron-dark.png"><img src="images/tile-monaco-dcaron-light.png" width="120" alt="Monaco ď fix" title="Fixes the wrong ď in the Monaco font."></picture></a>
@@ -31,6 +32,7 @@ Add-ons and integrations I run on my own home server.
 <p align="center"><a href="https://github.com/007hacky007/frigate-abr"><img src="images/banner-frigate-abr.webp" width="100%" alt="frigate-abr: Adaptive bitrate for Frigate: a quality selector on every player, GPU transcoding only while someone watches."></a></p>
 
 <p align="center">
+<a href="https://github.com/007hacky007/frigate-abr"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-frigate-abr-dark.png"><img src="images/tile-frigate-abr-light.png" width="120" alt="frigate-abr" title="Adaptive bitrate for Frigate: a quality selector on every player, GPU transcoding only while someone watches."></picture></a>
 <a href="https://github.com/007hacky007/jellyfin-csfd-rating"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-csfd-rating-dark.png"><img src="images/tile-csfd-rating-light.png" width="120" alt="ČSFD rating" title="Jellyfin plugin that shows ČSFD ratings on posters and detail pages."></picture></a>
 <a href="https://github.com/007hacky007/car_maintenance"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-car-maintenance-dark.png"><img src="images/tile-car-maintenance-light.png" width="120" alt="Car maintenance" title="Home Assistant integration that tracks service, inspection and vignette by date and mileage."></picture></a>
 <a href="https://github.com/007hacky007/faikin_power"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-faikin-power-dark.png"><img src="images/tile-faikin-power-light.png" width="120" alt="Faikin power" title="Estimated power use for Faikin air conditioners, native in Home Assistant."></picture></a>
@@ -41,11 +43,13 @@ Add-ons and integrations I run on my own home server.
 
 ## 🤖 Tools for AI coding agents
 
-MCP servers that give an agent real access, with clear limits on what it can touch.
+MCP servers and skills that give an agent real access, with clear limits on what it can touch.
 
-<p align="center"><a href="https://github.com/007hacky007/winbench"><img src="images/banner-winbench.webp" width="100%" alt="winbench: Lets an AI coding agent drive a Windows test VM: GUI automation, crash dumps, debugging, snapshots."></a></p>
+<p align="center"><a href="https://github.com/007hacky007/linux-perf-debugging"><img src="images/banner-linux-perf-debugging.webp" width="100%" alt="linux-perf-debugging: Agent Skill that debugs a slow Linux server like a performance engineer, with a guard on every command it runs."></a></p>
 
 <p align="center">
+<a href="https://github.com/007hacky007/linux-perf-debugging"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-linux-perf-debugging-dark.png"><img src="images/tile-linux-perf-debugging-light.png" width="120" alt="linux-perf-debugging" title="Agent Skill that debugs a slow Linux server like a performance engineer, with a guard on every command it runs."></picture></a>
+<a href="https://github.com/007hacky007/winbench"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-winbench-dark.png"><img src="images/tile-winbench-light.png" width="120" alt="winbench" title="Lets an AI coding agent drive a Windows test VM: GUI automation, crash dumps, debugging, snapshots."></picture></a>
 <a href="https://github.com/007hacky007/mail-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-mail-mcp-dark.png"><img src="images/tile-mail-mcp-light.png" width="120" alt="mail-mcp" title="Apple Mail MCP server: reads mail and writes drafts, and cannot send or delete anything."></picture></a>
 </p>
 
@@ -58,6 +62,7 @@ Old games running natively on Apple Silicon Macs and modern Windows, often with 
 <p align="center"><a href="https://github.com/007hacky007/street-rod-remastered"><img src="images/banner-street-rod.webp" width="100%" alt="Street Rod: The 1989 hot-rod game, native on Windows and Apple Silicon Macs, with a smooth high-resolution road."></a></p>
 
 <p align="center">
+<a href="https://github.com/007hacky007/street-rod-remastered"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-street-rod-dark.png"><img src="images/tile-street-rod-light.png" width="120" alt="Street Rod" title="The 1989 hot-rod game, native on Windows and Apple Silicon Macs, with a smooth high-resolution road."></picture></a>
 <a href="https://github.com/007hacky007/NFSU2-macOS-native"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-nfs-underground-2-dark.png"><img src="images/tile-nfs-underground-2-light.png" width="120" alt="NFS Underground 2" title="Native on Apple Silicon Macs: 119 fps where Wine gets 10-15."></picture></a>
 <a href="https://github.com/007hacky007/mad-tv-upscaled"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-mad-tv-dark.png"><img src="images/tile-mad-tv-light.png" width="120" alt="Mad TV" title="The 1991 TV station manager on macOS and Windows, every picture upscaled 6x."></picture></a>
 <a href="https://github.com/007hacky007/horke-leto-remastered"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-horke-leto-dark.png"><img src="images/tile-horke-leto-light.png" width="120" alt="Horké léto" title="The 1998 Czech adventure on macOS and Windows, upscaled and redrawn."></picture></a>

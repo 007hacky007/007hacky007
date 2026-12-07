@@ -19,7 +19,7 @@ class AssetsTest(unittest.TestCase):
         self.assertEqual([c.id for c in p.categories], ["apps", "home", "ai", "games"])
         self.assertEqual(
             {p.spotlight(c.id).id for c in p.categories},
-            {"recoverkit", "frigate-abr", "winbench", "street-rod"},
+            {"recoverkit", "frigate-abr", "linux-perf-debugging", "street-rod"},
         )
         self.assertEqual(len(p.contributions), 8)
 
