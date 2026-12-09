@@ -49,6 +49,7 @@ MCP servers and skills that give an agent real access, with clear limits on what
 
 <p align="center">
 <a href="https://github.com/007hacky007/linux-perf-debugging"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-linux-perf-debugging-dark.png"><img src="images/tile-linux-perf-debugging-light.png" width="120" alt="linux-perf-debugging" title="Agent Skill that debugs a slow Linux server like a performance engineer, with a guard on every command it runs."></picture></a>
+<a href="https://github.com/007hacky007/shell-gate"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-shell-gate-dark.png"><img src="images/tile-shell-gate-light.png" width="120" alt="shell-gate" title="Claude Code plugin that checks every shell command: reads run, changes ask first, anything too complex to check is refused."></picture></a>
 <a href="https://github.com/007hacky007/winbench"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-winbench-dark.png"><img src="images/tile-winbench-light.png" width="120" alt="winbench" title="Lets an AI coding agent drive a Windows test VM: GUI automation, crash dumps, debugging, snapshots."></picture></a>
 <a href="https://github.com/007hacky007/mail-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-mail-mcp-dark.png"><img src="images/tile-mail-mcp-light.png" width="120" alt="mail-mcp" title="Apple Mail MCP server: reads mail and writes drafts, and cannot send or delete anything."></picture></a>
 </p>
