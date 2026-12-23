@@ -5,7 +5,7 @@
 user = "007hacky007"
 heading = "Hi there 👋"
 intro = [
-  "I've been running Linux servers professionally for over 15 years, mostly Debian, and writing the tooling around them. Security is the part I care about most.",
+  "I've been running Linux servers professionally for 18 years, mostly Debian, and writing the tooling around them. Security is the part I care about most.",
   "Here I publish what I build for myself: tools that let AI coding agents do real work, add-ons for my home server and small desktop apps. Old games ported to modern machines are at the bottom.",
 ]
 
@@ -30,6 +30,7 @@ lead = "Built because I needed them, someone around me did, the topic interested
 [[category]]
 id = "games"
 nav = "Old games"
+layout = "links"
 heading = "🎮 Old games on new machines"
 lead = "Old games running natively on Apple Silicon Macs and modern Windows, often with upscaled or redrawn art. Most need your own copy of the game."
 

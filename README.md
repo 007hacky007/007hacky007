@@ -2,7 +2,7 @@
 
 # Hi there 👋
 
-I've been running Linux servers professionally for over 15 years, mostly Debian, and writing the tooling around them. Security is the part I care about most.
+I've been running Linux servers professionally for 18 years, mostly Debian, and writing the tooling around them. Security is the part I care about most.
 
 Here I publish what I build for myself: tools that let AI coding agents do real work, add-ons for my home server and small desktop apps. Old games ported to modern machines are at the bottom.
 
@@ -59,21 +59,7 @@ Built because I needed them, someone around me did, the topic interested me or t
 
 Old games running natively on Apple Silicon Macs and modern Windows, often with upscaled or redrawn art. Most need your own copy of the game.
 
-<p align="center"><a href="https://github.com/007hacky007/street-rod-remastered"><img src="images/banner-street-rod.webp" width="100%" alt="Street Rod: The 1989 hot-rod game, native on Windows and Apple Silicon Macs, with a smooth high-resolution road."></a></p>
-
-<p align="center">
-<a href="https://github.com/007hacky007/street-rod-remastered"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-street-rod-dark.png"><img src="images/tile-street-rod-light.png" width="120" alt="Street Rod" title="The 1989 hot-rod game, native on Windows and Apple Silicon Macs, with a smooth high-resolution road."></picture></a>
-<a href="https://github.com/007hacky007/NFSU2-macOS-native"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-nfs-underground-2-dark.png"><img src="images/tile-nfs-underground-2-light.png" width="120" alt="NFS Underground 2" title="Native on Apple Silicon Macs: 119 fps where Wine gets 10-15."></picture></a>
-<a href="https://github.com/007hacky007/mad-tv-upscaled"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-mad-tv-dark.png"><img src="images/tile-mad-tv-light.png" width="120" alt="Mad TV" title="The 1991 TV station manager on macOS and Windows, every picture upscaled 6x."></picture></a>
-<a href="https://github.com/007hacky007/horke-leto-remastered"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-horke-leto-dark.png"><img src="images/tile-horke-leto-light.png" width="120" alt="Horké léto" title="The 1998 Czech adventure on macOS and Windows, upscaled and redrawn."></picture></a>
-<a href="https://github.com/007hacky007/kdo-chce-bit-milionare"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-kdo-chce-bit-milionare-dark.png"><img src="images/tile-kdo-chce-bit-milionare-light.png" width="120" alt="Kdo chce bít milionáře" title="Native port of the 2000 Czech game for Windows and macOS, with optional upscaled art."></picture></a>
-<a href="https://github.com/007hacky007/gearhead-garage-macos-arm64"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-gearhead-garage-dark.png"><img src="images/tile-gearhead-garage-light.png" width="120" alt="Gearhead Garage" title="Gearhead Garage running natively on Apple Silicon Macs."></picture></a>
-<a href="https://github.com/007hacky007/black-and-white-2"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-black-and-white-2-dark.png"><img src="images/tile-black-and-white-2-light.png" width="120" alt="Black &amp; White 2" title="Native Apple Silicon port by static recompilation."></picture></a>
-<a href="https://github.com/007hacky007/thats-you-desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-thats-you-dark.png"><img src="images/tile-thats-you-light.png" width="120" alt="That&#x27;s You!" title="The PS4 party game on Mac and PC, with phones as controllers."></picture></a>
-<a href="https://github.com/007hacky007/need-for-speed-4-macos-arm64"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-nfs-4-dark.png"><img src="images/tile-nfs-4-light.png" width="120" alt="NFS 4" title="Need for Speed IV: High Stakes, native on Apple Silicon Macs."></picture></a>
-<a href="https://github.com/007hacky007/nfs-porsche-macos-arm64"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-nfs-porsche-dark.png"><img src="images/tile-nfs-porsche-light.png" width="120" alt="NFS Porsche" title="Need for Speed: Porsche Unleashed, native on Apple Silicon Macs with Metal graphics."></picture></a>
-<a href="https://github.com/007hacky007/nfs-most-wanted-macos-arm64"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-nfs-most-wanted-dark.png"><img src="images/tile-nfs-most-wanted-light.png" width="120" alt="NFS Most Wanted" title="Need for Speed Most Wanted (2005), native on Apple Silicon Macs with Metal graphics."></picture></a>
-</p>
+[Street Rod](https://github.com/007hacky007/street-rod-remastered) · [NFS Underground 2](https://github.com/007hacky007/NFSU2-macOS-native) · [Mad TV](https://github.com/007hacky007/mad-tv-upscaled) · [Horké léto](https://github.com/007hacky007/horke-leto-remastered) · [Kdo chce bít milionáře](https://github.com/007hacky007/kdo-chce-bit-milionare) · [Gearhead Garage](https://github.com/007hacky007/gearhead-garage-macos-arm64) · [Black & White 2](https://github.com/007hacky007/black-and-white-2) · [That's You!](https://github.com/007hacky007/thats-you-desktop) · [NFS 4](https://github.com/007hacky007/need-for-speed-4-macos-arm64) · [NFS Porsche](https://github.com/007hacky007/nfs-porsche-macos-arm64) · [NFS Most Wanted](https://github.com/007hacky007/nfs-most-wanted-macos-arm64)
 
 <a id="contributions"></a>
 
