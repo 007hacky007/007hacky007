@@ -7,6 +7,7 @@ import tomllib
 from dataclasses import dataclass, fields
 from pathlib import Path
 
+LAYOUTS = ("tiles", "links")
 BANNER_STYLES = ("window", "bleed", "before_after", "terminal")
 MAX_NAME = 24
 # U+2010..U+2015 and U+2212, built from code points so this file stays ASCII.
@@ -50,6 +51,7 @@ class Category:
     heading: str
     lead: str
     nav: str
+    layout: str = "tiles"  # "links": one line of text links, no banner or icons
 
 
 @dataclass(frozen=True)
@@ -116,6 +118,9 @@ def load_profile(path: Path) -> Profile:
     prof = data.get("profile", {})
     categories = tuple(_build(Category, c, f"category {c.get('id')}") for c in data.get("category", []))
     cat_ids = [c.id for c in categories]
+    for c in categories:
+        if c.layout not in LAYOUTS:
+            raise ConfigError(f"category {c.id}: unknown layout {c.layout}")
 
     projects, seen = [], set()
     for raw in data.get("project", []):

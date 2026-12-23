@@ -40,10 +40,12 @@ def render_readme(profile: Profile) -> str:
 
     for c in profile.categories:
         spot = profile.spotlight(c.id)
+        out += [f'<a id="{c.id}"></a>', f"## {c.heading}", c.lead]
+        if c.layout == "links":
+            row = [spot, *profile.others(c.id)]
+            out.append(" · ".join(f"[{p.name}]({profile.repo_url(p)})" for p in row))
+            continue
         out += [
-            f'<a id="{c.id}"></a>',
-            f"## {c.heading}",
-            c.lead,
             f'<p align="center"><a href="{profile.repo_url(spot)}"><img src="{banner_path(spot)}" '
             f'width="100%" alt="{_attr(spot.name + ": " + spot.blurb)}"></a></p>',
         ]
