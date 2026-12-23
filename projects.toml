@@ -6,20 +6,8 @@ user = "007hacky007"
 heading = "Hi there 👋"
 intro = [
   "I've been running Linux servers professionally for over 15 years, mostly Debian, and writing the tooling around them. Security is the part I care about most.",
-  "Here I publish what I build for myself: small desktop apps, add-ons for my home server and tools that let AI coding agents do real work. Old games ported to modern machines are at the bottom.",
+  "Here I publish what I build for myself: tools that let AI coding agents do real work, add-ons for my home server and small desktop apps. Old games ported to modern machines are at the bottom.",
 ]
-
-[[category]]
-id = "apps"
-nav = "Desktop apps"
-heading = "🖥️ Small apps that fix one thing"
-lead = "Built because I needed them, someone around me did, the topic interested me or there was no open source alternative."
-
-[[category]]
-id = "home"
-nav = "Home server"
-heading = "🏠 Running Jellyfin, Frigate or Home Assistant?"
-lead = "Add-ons and integrations I run on my own home server."
 
 [[category]]
 id = "ai"
@@ -28,52 +16,72 @@ heading = "🤖 Tools for AI coding agents"
 lead = "MCP servers and skills that give an agent real access, with clear limits on what it can touch."
 
 [[category]]
+id = "home"
+nav = "Home server"
+heading = "🏠 Running Jellyfin, Frigate or Home Assistant?"
+lead = "Add-ons and integrations I run on my own home server."
+
+[[category]]
+id = "apps"
+nav = "Desktop apps"
+heading = "🖥️ Small apps that fix one thing"
+lead = "Built because I needed them, someone around me did, the topic interested me or there was no open source alternative."
+
+[[category]]
 id = "games"
 nav = "Old games"
 heading = "🎮 Old games on new machines"
 lead = "Old games running natively on Apple Silicon Macs and modern Windows, often with upscaled or redrawn art. Most need your own copy of the game."
 
-# ---------- Desktop apps ----------
+# ---------- AI agent tools ----------
 
 [[project]]
-id = "recoverkit"
-repo = "RecoverKit"
-name = "RecoverKit"
-category = "apps"
-blurb = "Password recovery for your own Office, PDF, ZIP/RAR, VeraCrypt, iPhone backup and Wi-Fi files."
-icon = "assets/icons/recoverkit.svg"
+id = "linux-perf-debugging"
+repo = "linux-perf-debugging"
+name = "linux-perf-debugging"
+category = "ai"
+blurb = "Agent Skill that debugs a slow Linux server like a performance engineer, with a guard on every command it runs."
+icon = "assets/icons/linux-perf-debugging.svg"
 [project.banner]
-style = "window"
-kicker = "Desktop app · Windows"
-title = "RecoverKit"
-text = "Get back the password to your own PDF, Office file, ZIP or VeraCrypt volume."
-colors = ["#1d4ed8", "#0b1b4a"]
-accent = "#a9c4ff"
-images = ["assets/shots/recoverkit-log.png", "assets/shots/recoverkit-wizard.png"]
+style = "terminal"
+kicker = "Agent Skill · Claude Code plugin"
+title = "linux-perf-debugging"
+text = "Let your AI agent find why a Linux server is slow, safely."
+colors = ["#9a3412", "#1c0a05"]
+accent = "#fdba74"
+lines = [
+  "› Load is above 25 on 8 CPUs. Buy 32?",
+  "Bottleneck: I/O on a suspended device,",
+  "not CPU. 32 CPUs would not fix this.",
+  "Evidence: vmstat r 0, b 33, wa 100",
+  "/sys/block/dm-0/dm/suspended = 1",
+  "Next: dmsetup resume archive-data",
+  "(proposed; needs your approval)",
+]
 
 [[project]]
-id = "photounwatermark"
-repo = "PhotoUnwatermark"
-name = "PhotoUnwatermark"
-category = "apps"
-blurb = "Remove the same visible watermark from a whole set of photos. macOS and Windows."
-icon = "assets/icons/photounwatermark.svg"
+id = "shell-gate"
+repo = "shell-gate"
+name = "shell-gate"
+category = "ai"
+blurb = "Claude Code plugin that checks every shell command: reads run, changes ask first, anything too complex to check is refused."
+icon = "assets/icons/shell-gate.svg"
 
 [[project]]
-id = "sleep-on-low-battery"
-repo = "macos-sleep-on-low-battery"
-name = "Sleep on Low Battery"
-category = "apps"
-blurb = "Puts your Mac to sleep at a set battery level, even when something keeps it awake."
-icon = "assets/icons/sleep-on-low-battery.png"
+id = "winbench"
+repo = "winbench"
+name = "winbench"
+category = "ai"
+blurb = "Lets an AI coding agent drive a Windows test VM: GUI automation, crash dumps, debugging, snapshots."
+icon = "assets/icons/winbench.svg"
 
 [[project]]
-id = "monaco-dcaron"
-repo = "monaco-font-dcaron-fix"
-name = "Monaco ď fix"
-category = "apps"
-blurb = "Fixes the wrong ď in the Monaco font."
-icon = "assets/icons/monaco-dcaron.svg"
+id = "mail-mcp"
+repo = "mail-mcp"
+name = "mail-mcp"
+category = "ai"
+blurb = "Apple Mail MCP server: reads mail and writes drafts, and cannot send or delete anything."
+icon = "assets/icons/mail-mcp.svg"
 
 # ---------- Home server ----------
 
@@ -126,55 +134,39 @@ category = "home"
 blurb = "Cleans up movie names in your library using ČSFD."
 icon = "assets/icons/library-renamer.svg"
 
-# ---------- AI agent tools ----------
+# ---------- Desktop apps ----------
 
 [[project]]
-id = "linux-perf-debugging"
-repo = "linux-perf-debugging"
-name = "linux-perf-debugging"
-category = "ai"
-blurb = "Agent Skill that debugs a slow Linux server like a performance engineer, with a guard on every command it runs."
-icon = "assets/icons/linux-perf-debugging.svg"
+id = "recoverkit"
+repo = "RecoverKit"
+name = "RecoverKit"
+category = "apps"
+blurb = "Password recovery for your own Office, PDF, ZIP/RAR, VeraCrypt, iPhone backup and Wi-Fi files."
+icon = "assets/icons/recoverkit.svg"
 [project.banner]
-style = "terminal"
-kicker = "Agent Skill · Claude Code plugin"
-title = "linux-perf-debugging"
-text = "Let your AI agent find why a Linux server is slow, safely."
-colors = ["#9a3412", "#1c0a05"]
-accent = "#fdba74"
-lines = [
-  "› Load is above 25 on 8 CPUs. Buy 32?",
-  "Bottleneck: I/O on a suspended device,",
-  "not CPU. 32 CPUs would not fix this.",
-  "Evidence: vmstat r 0, b 33, wa 100",
-  "/sys/block/dm-0/dm/suspended = 1",
-  "Next: dmsetup resume archive-data",
-  "(proposed; needs your approval)",
-]
+style = "window"
+kicker = "Desktop app · Windows"
+title = "RecoverKit"
+text = "Get back the password to your own PDF, Office file, ZIP or VeraCrypt volume."
+colors = ["#1d4ed8", "#0b1b4a"]
+accent = "#a9c4ff"
+images = ["assets/shots/recoverkit-log.png", "assets/shots/recoverkit-wizard.png"]
 
 [[project]]
-id = "shell-gate"
-repo = "shell-gate"
-name = "shell-gate"
-category = "ai"
-blurb = "Claude Code plugin that checks every shell command: reads run, changes ask first, anything too complex to check is refused."
-icon = "assets/icons/shell-gate.svg"
+id = "sleep-on-low-battery"
+repo = "macos-sleep-on-low-battery"
+name = "Sleep on Low Battery"
+category = "apps"
+blurb = "Puts your Mac to sleep at a set battery level, even when something keeps it awake."
+icon = "assets/icons/sleep-on-low-battery.png"
 
 [[project]]
-id = "winbench"
-repo = "winbench"
-name = "winbench"
-category = "ai"
-blurb = "Lets an AI coding agent drive a Windows test VM: GUI automation, crash dumps, debugging, snapshots."
-icon = "assets/icons/winbench.svg"
-
-[[project]]
-id = "mail-mcp"
-repo = "mail-mcp"
-name = "mail-mcp"
-category = "ai"
-blurb = "Apple Mail MCP server: reads mail and writes drafts, and cannot send or delete anything."
-icon = "assets/icons/mail-mcp.svg"
+id = "monaco-dcaron"
+repo = "monaco-font-dcaron-fix"
+name = "Monaco ď fix"
+category = "apps"
+blurb = "Fixes the wrong ď in the Monaco font."
+icon = "assets/icons/monaco-dcaron.svg"
 
 # ---------- Old games ----------
 

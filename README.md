@@ -4,23 +4,23 @@
 
 I've been running Linux servers professionally for over 15 years, mostly Debian, and writing the tooling around them. Security is the part I care about most.
 
-Here I publish what I build for myself: small desktop apps, add-ons for my home server and tools that let AI coding agents do real work. Old games ported to modern machines are at the bottom.
+Here I publish what I build for myself: tools that let AI coding agents do real work, add-ons for my home server and small desktop apps. Old games ported to modern machines are at the bottom.
 
-<p><a href="#user-content-apps">Desktop apps</a> · <a href="#user-content-home">Home server</a> · <a href="#user-content-ai">AI agent tools</a> · <a href="#user-content-games">Old games</a> · <a href="#user-content-contributions">Contributions</a></p>
+<p><a href="#user-content-ai">AI agent tools</a> · <a href="#user-content-home">Home server</a> · <a href="#user-content-apps">Desktop apps</a> · <a href="#user-content-games">Old games</a> · <a href="#user-content-contributions">Contributions</a></p>
 
-<a id="apps"></a>
+<a id="ai"></a>
 
-## 🖥️ Small apps that fix one thing
+## 🤖 Tools for AI coding agents
 
-Built because I needed them, someone around me did, the topic interested me or there was no open source alternative.
+MCP servers and skills that give an agent real access, with clear limits on what it can touch.
 
-<p align="center"><a href="https://github.com/007hacky007/RecoverKit"><img src="images/banner-recoverkit.webp" width="100%" alt="RecoverKit: Password recovery for your own Office, PDF, ZIP/RAR, VeraCrypt, iPhone backup and Wi-Fi files."></a></p>
+<p align="center"><a href="https://github.com/007hacky007/linux-perf-debugging"><img src="images/banner-linux-perf-debugging.webp" width="100%" alt="linux-perf-debugging: Agent Skill that debugs a slow Linux server like a performance engineer, with a guard on every command it runs."></a></p>
 
 <p align="center">
-<a href="https://github.com/007hacky007/RecoverKit"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-recoverkit-dark.png"><img src="images/tile-recoverkit-light.png" width="120" alt="RecoverKit" title="Password recovery for your own Office, PDF, ZIP/RAR, VeraCrypt, iPhone backup and Wi-Fi files."></picture></a>
-<a href="https://github.com/007hacky007/PhotoUnwatermark"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-photounwatermark-dark.png"><img src="images/tile-photounwatermark-light.png" width="120" alt="PhotoUnwatermark" title="Remove the same visible watermark from a whole set of photos. macOS and Windows."></picture></a>
-<a href="https://github.com/007hacky007/macos-sleep-on-low-battery"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-sleep-on-low-battery-dark.png"><img src="images/tile-sleep-on-low-battery-light.png" width="120" alt="Sleep on Low Battery" title="Puts your Mac to sleep at a set battery level, even when something keeps it awake."></picture></a>
-<a href="https://github.com/007hacky007/monaco-font-dcaron-fix"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-monaco-dcaron-dark.png"><img src="images/tile-monaco-dcaron-light.png" width="120" alt="Monaco ď fix" title="Fixes the wrong ď in the Monaco font."></picture></a>
+<a href="https://github.com/007hacky007/linux-perf-debugging"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-linux-perf-debugging-dark.png"><img src="images/tile-linux-perf-debugging-light.png" width="120" alt="linux-perf-debugging" title="Agent Skill that debugs a slow Linux server like a performance engineer, with a guard on every command it runs."></picture></a>
+<a href="https://github.com/007hacky007/shell-gate"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-shell-gate-dark.png"><img src="images/tile-shell-gate-light.png" width="120" alt="shell-gate" title="Claude Code plugin that checks every shell command: reads run, changes ask first, anything too complex to check is refused."></picture></a>
+<a href="https://github.com/007hacky007/winbench"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-winbench-dark.png"><img src="images/tile-winbench-light.png" width="120" alt="winbench" title="Lets an AI coding agent drive a Windows test VM: GUI automation, crash dumps, debugging, snapshots."></picture></a>
+<a href="https://github.com/007hacky007/mail-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-mail-mcp-dark.png"><img src="images/tile-mail-mcp-light.png" width="120" alt="mail-mcp" title="Apple Mail MCP server: reads mail and writes drafts, and cannot send or delete anything."></picture></a>
 </p>
 
 <a id="home"></a>
@@ -39,19 +39,18 @@ Add-ons and integrations I run on my own home server.
 <a href="https://github.com/007hacky007/jellyfin-content-renamer-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-library-renamer-dark.png"><img src="images/tile-library-renamer-light.png" width="120" alt="Library renamer" title="Cleans up movie names in your library using ČSFD."></picture></a>
 </p>
 
-<a id="ai"></a>
+<a id="apps"></a>
 
-## 🤖 Tools for AI coding agents
+## 🖥️ Small apps that fix one thing
 
-MCP servers and skills that give an agent real access, with clear limits on what it can touch.
+Built because I needed them, someone around me did, the topic interested me or there was no open source alternative.
 
-<p align="center"><a href="https://github.com/007hacky007/linux-perf-debugging"><img src="images/banner-linux-perf-debugging.webp" width="100%" alt="linux-perf-debugging: Agent Skill that debugs a slow Linux server like a performance engineer, with a guard on every command it runs."></a></p>
+<p align="center"><a href="https://github.com/007hacky007/RecoverKit"><img src="images/banner-recoverkit.webp" width="100%" alt="RecoverKit: Password recovery for your own Office, PDF, ZIP/RAR, VeraCrypt, iPhone backup and Wi-Fi files."></a></p>
 
 <p align="center">
-<a href="https://github.com/007hacky007/linux-perf-debugging"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-linux-perf-debugging-dark.png"><img src="images/tile-linux-perf-debugging-light.png" width="120" alt="linux-perf-debugging" title="Agent Skill that debugs a slow Linux server like a performance engineer, with a guard on every command it runs."></picture></a>
-<a href="https://github.com/007hacky007/shell-gate"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-shell-gate-dark.png"><img src="images/tile-shell-gate-light.png" width="120" alt="shell-gate" title="Claude Code plugin that checks every shell command: reads run, changes ask first, anything too complex to check is refused."></picture></a>
-<a href="https://github.com/007hacky007/winbench"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-winbench-dark.png"><img src="images/tile-winbench-light.png" width="120" alt="winbench" title="Lets an AI coding agent drive a Windows test VM: GUI automation, crash dumps, debugging, snapshots."></picture></a>
-<a href="https://github.com/007hacky007/mail-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-mail-mcp-dark.png"><img src="images/tile-mail-mcp-light.png" width="120" alt="mail-mcp" title="Apple Mail MCP server: reads mail and writes drafts, and cannot send or delete anything."></picture></a>
+<a href="https://github.com/007hacky007/RecoverKit"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-recoverkit-dark.png"><img src="images/tile-recoverkit-light.png" width="120" alt="RecoverKit" title="Password recovery for your own Office, PDF, ZIP/RAR, VeraCrypt, iPhone backup and Wi-Fi files."></picture></a>
+<a href="https://github.com/007hacky007/macos-sleep-on-low-battery"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-sleep-on-low-battery-dark.png"><img src="images/tile-sleep-on-low-battery-light.png" width="120" alt="Sleep on Low Battery" title="Puts your Mac to sleep at a set battery level, even when something keeps it awake."></picture></a>
+<a href="https://github.com/007hacky007/monaco-font-dcaron-fix"><picture><source media="(prefers-color-scheme: dark)" srcset="images/tile-monaco-dcaron-dark.png"><img src="images/tile-monaco-dcaron-light.png" width="120" alt="Monaco ď fix" title="Fixes the wrong ď in the Monaco font."></picture></a>
 </p>
 
 <a id="games"></a>
