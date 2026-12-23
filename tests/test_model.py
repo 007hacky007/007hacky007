@@ -52,6 +52,9 @@ class ModelTest(unittest.TestCase):
             "https://github.com/c9dev/penguin-mail/pulls?q=author:007hacky007",
         )
 
+    def test_rejects_unknown_layout(self):
+        self.assertConfigError("layout", '[[category]]\n', '[[category]]\nlayout = "grid"\n')
+
     def test_rejects_two_spotlights(self):
         self.assertConfigError(
             "a", 'icon = "b.png"\n',

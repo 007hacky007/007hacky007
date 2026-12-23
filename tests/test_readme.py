@@ -8,8 +8,9 @@ from tools.readme import banner_path, render_readme, tile_path
 ROOT = Path(__file__).resolve().parent.parent
 PROFILE = load_profile(ROOT / "projects.toml")
 README = render_readme(PROFILE)
+TILED = [c for c in PROFILE.categories if c.layout == "tiles"]
 DASHES = re.compile("[" + chr(0x2010) + "-" + chr(0x2015) + chr(0x2212) + "]")
-INTRO_1 = "I've been running Linux servers professionally for over 15 years, mostly Debian, and writing the tooling around them. Security is the part I care about most."
+INTRO_1 = "I've been running Linux servers professionally for 18 years, mostly Debian, and writing the tooling around them. Security is the part I care about most."
 INTRO_2 = "Here I publish what I build for myself: tools that let AI coding agents do real work, add-ons for my home server and small desktop apps. Old games ported to modern machines are at the bottom."
 
 
@@ -44,16 +45,16 @@ class ReadmeTest(unittest.TestCase):
             self.assertEqual(README.count(f'<a id="{h.removeprefix("user-content-")}"></a>'), 1, h)
 
     def test_spotlight_banner_links_repo(self):
-        for c in PROFILE.categories:
+        for c in TILED:
             p = PROFILE.spotlight(c.id)
             with self.subTest(c=c.id):
                 pat = rf'<a href="{re.escape(PROFILE.repo_url(p))}"><img src="{re.escape(banner_path(p))}" width="100%" alt="[^"]+"></a>'
                 self.assertEqual(len(re.findall(pat, README)), 1)
-        self.assertEqual(README.count(".webp"), 4)
+        self.assertEqual(README.count(".webp"), len(TILED))
 
     def test_tile_uses_picture(self):
         for p in PROFILE.projects:
-            if p.banner:
+            if p.banner or p.category not in [c.id for c in TILED]:
                 continue
             with self.subTest(p=p.id):
                 pat = (
@@ -62,10 +63,19 @@ class ReadmeTest(unittest.TestCase):
                     rf'<img src="{re.escape(tile_path(p, "light"))}" width="120" alt="[^"]+" title="[^"]+"></picture></a>'
                 )
                 self.assertEqual(len(re.findall(pat, README)), 1)
-        self.assertEqual(README.count("<picture>"), len(PROFILE.projects))
+        self.assertEqual(README.count("<picture>"), sum(1 + len(PROFILE.others(c.id)) for c in TILED))
+
+    def test_links_layout_is_one_line_of_links(self):
+        for c in PROFILE.categories:
+            if c.layout != "links":
+                continue
+            section = README.split(f'<a id="{c.id}"></a>', 1)[1].split('<a id="', 1)[0]
+            line = section.strip().split("\n\n")[-1]
+            names = re.findall(r"\[([^]]+)\]\(https://github\.com/007hacky007/[^)]+\)", line)
+            self.assertEqual(names, [p.name for p in [PROFILE.spotlight(c.id), *PROFILE.others(c.id)]])
+            self.assertNotIn("<img", section)
 
     def test_alt_is_escaped(self):
-        self.assertIn('alt="Black &amp; White 2"', README)
         for attr in re.findall(r'(?:alt|title)="([^"]*)"', README):
             self.assertNotRegex(attr, r"&(?!amp;|quot;|#x27;|lt;|gt;)")
 
@@ -92,7 +102,7 @@ if __name__ == "__main__":
 
 class SpotlightTileTest(unittest.TestCase):
     def test_every_project_has_a_tile_and_the_spotlight_comes_first(self):
-        for c in PROFILE.categories:
+        for c in TILED:
             spot = PROFILE.spotlight(c.id)
             with self.subTest(c=c.id):
                 section = README.split(f'<a id="{c.id}"></a>', 1)[1].split('<a id="', 1)[0]
