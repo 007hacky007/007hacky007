@@ -16,7 +16,7 @@ RASTER = {".png", ".jpg", ".jpeg", ".webp"}
 class AssetsTest(unittest.TestCase):
     def test_projects_toml_loads(self):
         p = load_profile(ROOT / "projects.toml")
-        self.assertEqual([c.id for c in p.categories], ["apps", "home", "ai", "games"])
+        self.assertEqual([c.id for c in p.categories], ["ai", "home", "apps", "games"])
         self.assertEqual(
             {p.spotlight(c.id).id for c in p.categories},
             {"recoverkit", "frigate-abr", "linux-perf-debugging", "street-rod"},

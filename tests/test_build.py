@@ -40,12 +40,12 @@ class CaptionFitTest(unittest.TestCase):
         return render.screenshot(tile_html(p, "dark", ROOT), *TILE_SIZE)
 
     def test_normal_names_fit(self):
-        for name in ["PhotoUnwatermark", "Kdo chce bít milionáře", "NFS Underground 2"]:
+        for name in ["Sleep on Low Battery", "Kdo chce bít milionáře", "NFS Underground 2"]:
             with self.subTest(name=name):
                 self.assertFalse(tile_overflows(self.tile(name)))
 
     def test_long_single_word_is_caught(self):
-        self.assertTrue(tile_overflows(self.tile("PhotoUnwatermarkStudioXY")))
+        self.assertTrue(tile_overflows(self.tile("PhotoCatalogManagerStudioXYZ")))
 
     def test_three_lines_is_caught(self):
         self.assertTrue(tile_overflows(self.tile("WWW MMMMMMM WWWWW MMMMMM")))

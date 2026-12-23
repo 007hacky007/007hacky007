@@ -10,7 +10,7 @@ PROFILE = load_profile(ROOT / "projects.toml")
 README = render_readme(PROFILE)
 DASHES = re.compile("[" + chr(0x2010) + "-" + chr(0x2015) + chr(0x2212) + "]")
 INTRO_1 = "I've been running Linux servers professionally for over 15 years, mostly Debian, and writing the tooling around them. Security is the part I care about most."
-INTRO_2 = "Here I publish what I build for myself: small desktop apps, add-ons for my home server and tools that let AI coding agents do real work. Old games ported to modern machines are at the bottom."
+INTRO_2 = "Here I publish what I build for myself: tools that let AI coding agents do real work, add-ons for my home server and small desktop apps. Old games ported to modern machines are at the bottom."
 
 
 class ReadmeTest(unittest.TestCase):
@@ -39,7 +39,7 @@ class ReadmeTest(unittest.TestCase):
         # GitHub renders <a id="x"> as id="user-content-x" and, on profile pages,
         # does not map "#x" to it, so nav links must use the prefixed id.
         hrefs = re.findall(r'href="#([^"]+)"', README)
-        self.assertEqual(hrefs, [f"user-content-{i}" for i in ["apps", "home", "ai", "games", "contributions"]])
+        self.assertEqual(hrefs, [f"user-content-{i}" for i in ["ai", "home", "apps", "games", "contributions"]])
         for h in hrefs:
             self.assertEqual(README.count(f'<a id="{h.removeprefix("user-content-")}"></a>'), 1, h)
 
