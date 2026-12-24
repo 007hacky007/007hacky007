@@ -2,9 +2,9 @@
 
 # Hi there 👋
 
-I've been running Linux servers professionally for 18 years, mostly Debian, and writing the tooling around them. Security is the part I care about most.
+I've been running Linux servers professionally for over 18 years, mostly Debian, and writing the tooling around them. Security is the part I care about a lot.
 
-Here I publish what I build for myself: tools that let AI coding agents do real work, add-ons for my home server and small desktop apps. Old games ported to modern machines are at the bottom.
+Here I publish what I build for myself: tools that let AI coding agents do real work, add-ons for my home server, small desktop apps and some old games ported to modern machines.
 
 <p><a href="#user-content-ai">AI agent tools</a> · <a href="#user-content-home">Home server</a> · <a href="#user-content-apps">Desktop apps</a> · <a href="#user-content-games">Old games</a> · <a href="#user-content-contributions">Contributions</a></p>
 
